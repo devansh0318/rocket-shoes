@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-background: #0e0e0e;
+  --color-surface: #0e0e0e;
+  --color-surface-container: #1a1919;
+  --color-surface-container-low: #131313;
+  --color-surface-container-highest: #262626;
+  --color-primary: #ff8d8d;
+  --color-primary-container: #ff7578;
+  --color-on-surface-variant: #adaaaa;
+  --color-outline-variant: #494847;
+
+  --radius-none: 0px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-stroke-primary {
+    -webkit-text-stroke: 1px #ff8d8d;
+    color: transparent;
+  }
+
+  .velocity-gradient {
+    background: linear-gradient(45deg, #ff8d8d 0%, #ff7578 100%);
+  }
+
+  .glass-panel {
+    backdrop-filter: blur(20px);
+    background: rgba(38, 38, 38, 0.6);
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
